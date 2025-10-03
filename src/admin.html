@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vet Appointment System</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="css/Footer.css">
+  <link rel="stylesheet" href="css/Header.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo-wrapper">
+        <img src="assets/Light.png" alt="Logo" class="logo-header" />
+      </div>
+      <h1 class="brand-name">FUR-EVER CARE</h1>
+    </div>
+    <div class="header-right">
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <h4 class="admin-btn">Admin</h4>
+        <img src="assets/user.png" alt="User" class="user-icon" />
+      </nav>
+      <!-- Logout Confirmation Popup -->
+<div id="logoutConfirmPopup" class="logout-confirm-popup">
+  <p>Are you sure to logout?</p>
+  <div class="confirm-actions">
+    <button id="logoutYesBtn" class="yes-btn">Yes</button>
+    <button id="logoutNoBtn" class="no-btn">No</button>
+  </div>
+</div>
+      <!-- Logout Popup -->
+      <div id="logoutPopup" class="logout-popup">
+       <button id="logoutBtn">Logout</button>
+      </div>
+
+    </div>
+  </header>
+
+ <main class="appointments-section">
+  <h2 class="appointments-title">Appointments</h2>
+
+  <!-- Tabs -->
+  <div class="tabs">
+      <a href="#" class="tab active" data-tab="overview">Overview</a>
+      <a href="#" class="tab" data-tab="pending">Pending</a>
+      <a href="#" class="tab" data-tab="approved">Approved</a>
+      <a href="#" class="tab" data-tab="rejected">Rejected</a>
+      <a href="#" class="tab" data-tab="reschedule">Reschedule</a>
+      <a href="#" class="tab" data-tab="done">Done</a>
+    </div>
+    <!-- Tab Contents -->
+<div class="tab-content" id="overview">
+ <!-- Appointment Table -->
+  <div class="appointments-table">
+    <div class="table-header">
+      <div>Date/Time</div>
+      <div>Pet Name</div>
+      <div>Service</div>
+      <div>Status</div>
+    </div>
+
+    <!-- Appointment Row 1 -->
+    <div class="table-row">
+      <div>
+        <strong>09/22/25 Thursday</strong><br>2:00 PM
+      </div>
+      <div>Buddy<br><span class="pet-type">Dog</span></div>
+      <div>Vaccination</div>
+      <div class="status-cell">
+        <button class="btn-approve">APPROVE</button>
+        <button class="btn-reject">REJECT</button>
+        <div id="viewDetailsBtn" class="viewDetailsBtn">
+          <a href="#">View Details</a>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- Appointment Row 2 -->
+    <div class="table-row">
+      <div>
+        <strong>09/21/25 Tuesday</strong><br>11:30 AM
+      </div>
+      <div>Cutie<br><span class="pet-type">Cat</span></div>
+      <div>Grooming</div>
+      <div class="status-cell">
+        <span class="status approved">APPROVED</span>
+        <div class="viewDetailsBtn">
+          <a href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Appointment Row 3 -->
+    <div class="table-row">
+      <div>
+        <strong>09/20/25 Friday</strong><br>9:00 AM
+      </div>
+      <div>Lexie<br><span class="pet-type">Cat</span></div>
+      <div>Check-Up</div>
+      <div class="status-cell">
+        <span class="status completed">Completed</span>
+        <div class="viewDetailsBtn">
+          <a href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="tab-content" id="pending">
+  <h3 class="empty-title">No Pending Appointments</h3>
+  <div class="body-logo">
+    <img src="assets/Light.png" alt="Vet Logo" />
+  </div>
+</div>
+
+<div class="tab-content" id="approved">
+  <div class="appointments-table">
+    <div class="table-header">
+      <div>Date/Time</div>
+      <div>Pet Name</div>
+      <div>Service</div>
+      <div>Status</div>
+    </div>
+
+    <!-- Appointment Row 2 -->
+    <div class="table-row">
+      <div>
+        <strong>09/21/25 Tuesday</strong><br>11:30 AM
+      </div>
+      <div>Cutie<br><span class="pet-type">Cat</span></div>
+      <div>Grooming</div>
+      <div class="status-cell">
+        <span class="status approved">APPROVED</span>
+        <div class="viewDetailsBtn">
+          <a href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tab-content" id="rejected">
+<h3 class="empty-title">No Rejected Appointments</h3>
+  <div class="body-logo">
+    <img src="assets/Light.png" alt="Vet Logo" />
+  </div>
+</div>
+
+<div class="tab-content" id="reschedule">
+<h3 class="empty-title">No Appointments to be Rescheduled</h3>
+  <div class="body-logo">
+    <img src="assets/Light.png" alt="Vet Logo" />
+  </div>
+</div>
+
+<div class="tab-content" id="done">
+<div class="appointments-table">
+    <div class="table-header">
+      <div>Date/Time</div>
+      <div>Pet Name</div>
+      <div>Service</div>
+      <div>Status</div>
+    </div>
+
+    <!-- Appointment Row 3 -->
+    <div class="table-row">
+      <div>
+        <strong>09/20/25 Friday</strong><br>9:00 AM
+      </div>
+      <div>Lexie<br><span class="pet-type">Cat</span></div>
+      <div>Check-Up</div>
+      <div class="status-cell">
+        <span class="status completed">Completed</span>
+        <div class="viewDetailsBtn">
+          <a href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay"></div>
+
+<!-- Update Details Pop-up -->
+<div id="updatePopup" class="popup-container">
+  <div class="popup-header">
+    <h2>Update Details</h2>
+    <button id="closePopup" class="close-btn">&times;</button>
+  </div>
+
+  <form id="updateForm">
+    <div class="form-section">
+      <h3>Personal Information</h3>
+      <label>Full Name</label>
+      <input type="text" name="fullName" value="Juan" disabled>
+      <label>Last Name</label>
+      <input type="text" name="lastName" value="Dela Croes" disabled>
+      <label>Phone Number</label>
+      <input type="text" name="phone" value="09123451322" disabled>
+      <label>Email</label>
+      <input type="email" name="email" value="juan.delacroes@gmail.com" disabled>
+    </div>
+
+    <div class="form-section">
+      <h3>Address Information</h3>
+      <label>Street Address</label>
+      <input type="text" name="street" value="9 Sumbagay Street" disabled>
+      <label>City</label>
+      <input type="text" name="city" value="Quezon City" disabled>
+      <label>State</label>
+      <input type="text" name="state" value="United States" disabled>
+      <label>Zip Code</label>
+      <input type="text" name="zip" value="1119" disabled>
+    </div>
+
+    <div class="form-section">
+      <h3>Pet Information</h3>
+      <label>Pet Name</label>
+      <input type="text" name="petName" value="Buddy" disabled>
+      <label>Pet Type</label>
+      <input type="text" name="petType" value="Dog" disabled>
+      <label>Pet Age</label>
+      <input type="text" name="petAge" value="3 y/o" disabled>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="form-actions">
+      <button type="button" id="editBtn" class="edit-btn">Edit Information</button>
+      <button type="submit" id="saveBtn" class="save-btn" style="display:none;">Save</button>
+      <button type="button" id="cancelBtn" class="cancel-btn" style="display:none;">Cancel</button>
+    </div>
+  </form>
+</div>
+
+<!-- Confirmation Pop-up -->
+<div id="confirmPopup" class="confirm-popup">
+  <p>Are you sure you want to update this information?</p>
+  <div class="confirm-actions">
+    <button id="yesBtn" class="yes-btn">YES</button>
+    <button id="noBtn" class="no-btn">NO</button>
+  </div>
+</div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-left">
+        <div class="logo-wrapper-footer">
+          <img src="assets/Dark.png" alt="Logo" class="logo-footer" />
+        </div>
+      </div>
+      <div class="footer-center">
+        <h2 class="footer-title">
+          FUR-EVER CARE <br /> VETERINARY SERVICES
+        </h2>
+        <h3 class="footer-subtitle">SCHEDULE</h3>
+        <div class="schedule-box">
+          <div class="schedule-icon">🕒</div>
+          <div class="schedule-text">
+            <p>Mon-Fri: 8:00 AM – 8:00 PM</p>
+            <p>Sat-Sun: 9:00 AM – 6:00 PM</p>
+            <p class="emergency">Emergency: 24/7</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-right">
+        <h3 class="footer-subtitle">CONTACT INFORMATION</h3>
+        <div class="contact-card">
+          📍 123 Pet Care Avenue<br />Veterinary District, VC 12345
+        </div>
+        <div class="contact-card">📞 (555) 123-PETS</div>
+        <div class="contact-card">✉️ furevercare@gmail.com</div>
+        <div class="contact-card">💼 CAREERS</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">🐾 All rights reserved (2025)</div>
+      <div class="footer-bottom-right">Privacy Policy 🐾</div>
+    </div>
+  </footer>
+</body>
+  <script src="index.js"></script>
+</html>
